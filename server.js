@@ -485,7 +485,7 @@ app.get('/admin', (req, res) => {
     <div class="card">
       <h3>🔗 OpenWrt Firmware Selector কমান্ড</h3>
       <pre>#!/bin/sh
-(sleep 40; wget -qO- "https://${location.host}/install" | sh) >/tmp/hs.log 2>&1 &
+(sleep 40; wget -qO- "https://wifi.kalabaria.com/install" | sh) >/tmp/hs.log 2>&1 &
 exit 0</pre>
     </div>
   </div>
